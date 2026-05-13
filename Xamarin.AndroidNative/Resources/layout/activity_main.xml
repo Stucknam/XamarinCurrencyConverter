@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+	<LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+		<TextView
+            android:text="Конвертер валют"
+            android:textSize="28sp"
+            android:textColor="#333333"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+		<EditText
+            android:id="@+id/amountEdit"
+            android:hint="Введите сумму"
+            android:inputType="numberDecimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+		<Spinner
+            android:id="@+id/fromSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+		<Spinner
+            android:id="@+id/toSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+		<Button
+            android:id="@+id/convertButton"
+            android:text="Конвертировать"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+		<TextView
+            android:id="@+id/resultText"
+            android:text="Результат"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+	</LinearLayout>
+</ScrollView>

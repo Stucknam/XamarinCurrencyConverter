@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="ValCurs.xsd">
+      <SubType>Designer</SubType>
+      <LastGenOutput>ValCurs.Designer.cs</LastGenOutput>
+      <Generator>XsdCodeGenerator</Generator>
+    </None>
+  </ItemGroup>
+
+</Project>
